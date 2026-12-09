@@ -1,5 +1,4 @@
-
-import logo from './logo.png';
+import logo from './logo (1).png';
 import './App.css';
 
 export default function App() {
@@ -10,7 +9,7 @@ export default function App() {
         className="App-logo img-fluid"
          alt="logo" />
       </header>
-      hello
+      
     </div>
   );
 }
