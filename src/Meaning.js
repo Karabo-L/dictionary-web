@@ -4,28 +4,30 @@ import Synonyms from "./Synonyms";
 export default function Meaning(props)
 {
     console.log(props.meaning);
+    console.log(props.meaning.synonyms);
     
     return (
         <div className="Meaning"> 
+            <p><Synonyms synonyms = {props.meaning.synonyms} /></p>
             <h3>{props.meaning.partOfSpeech}</h3>
-            {props.meaning.definitions.map(function(definition, index)
+             
+            {props.meaning.definitions.map(function (definition, index)
             {
                 return(
                     <div key={index}>
-                        <p>
-                            <strong>Definition: </strong>
-                            {definition.definition}
+                        <div>
+                            <strong>Definition: </strong> {definition.definition}
                             <br />
                             <strong>Example: </strong>
                             <em>{definition.example}</em>
                             <br />
-                            <Synonyms synonyms = {definition.synonyms} />
-                            
-                        </p>
+                           
 
+                        </div>
                     </div>
                 );
-            })}  
+            })}
+              
         </div>
     );
 }
