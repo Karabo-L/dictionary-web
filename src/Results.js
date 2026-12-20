@@ -1,6 +1,7 @@
 //import React from "react";
 import Meaning from "./Meaning"
 import Phonetic from "./Phonetic";
+import Photos from "./Photos";
 
 export default function Results(props)
 {
@@ -28,6 +29,8 @@ export default function Results(props)
                         </div>
                     );
                 })}
+                <p className="Photos-note">NB: Could not get and api key for image search</p>
+                <Photos photos={props.photos} />
             </div>
         );
     }else{
