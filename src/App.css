@@ -1,3 +1,11 @@
+.App
+{
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 50px 45px 30px;
+  box-sizing: border-box;
+}
+
 .App-logo
 {
   max-width: 170px;
@@ -8,10 +16,43 @@
 .App-header
 {
   margin: 30px 0;
+  text-align: center;
+}
+
+.App-title
+{
+  margin: 0;
+  font-size: 38px;
+  font-weight: 700;
+  color: #d6119b;
+  letter-spacing: 0.5px;
 }
 
 .App-footer
 {
   text-align: center;
   margin: 30px 0;
+}
+
+
+
+
+@media (max-width: 480px)
+{
+ .Dictionary-button
+ {
+   padding: 8px 20px;
+ }
+
+ .Dictionary-status
+ {
+   margin: 40px 0 0;
+   text-align: center;
+ }
+
+ .Synonyms-word
+ {
+   padding: 0 ;
+ }
+
 }

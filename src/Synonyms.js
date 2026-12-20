@@ -2,11 +2,10 @@
 export default function Synonyms(props){
     if(props.synonyms){
         return(
-           <ul className="Synonyms">
-                {props.synonyms.map(function(synonym, index){
-                    return <li key={index}>{synonym}</li>
-                })} 
-            </ul>
+           <div>
+                <h4 className="Synonyms-heading">Synonyms:</h4>
+                <p className="Synonyms-list">{props.synonyms.join(", ")}</p>
+            </div>
         );
     }else{
         return null;

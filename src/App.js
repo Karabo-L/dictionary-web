@@ -10,6 +10,7 @@ export default function App() {
           <img src={logo} 
           className="App-logo img-fluid"
            alt="logo" />
+           <h1 className="App-title">Dictionary</h1>
         </header>
         <main>
           <Dictionary />

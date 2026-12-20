@@ -19,16 +19,15 @@ export default function Dictionary() {
         axios.get(apiUrl).then(handleResponse);
     }
 
-
-
     function handleKeywordChange(event){
         setsKeyword(event.target.value);
     }
 
   return (
     <div className="Dictionary">
-        <form onSubmit={search}>
-            <input type="search" onChange={handleKeywordChange}/>
+        <form className="Dictionary-form" onSubmit={search}>
+            <input type="search" className="Dictionary-input" onChange={handleKeywordChange} placeholder="Search for a word..." />
+            <button type="submit" className="Dictionary-button">Search</button>
         </form>
         <Results results={results} />
     </div>

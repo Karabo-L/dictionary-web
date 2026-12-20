@@ -8,25 +8,24 @@ export default function Meaning(props)
     
     return (
         <div className="Meaning"> 
-            <p><Synonyms synonyms = {props.meaning.synonyms} /></p>
-            <h3>{props.meaning.partOfSpeech}</h3>
-             
+            
+            <h3 className="Meaning-part">{props.meaning.partOfSpeech}</h3>
+            <ol className="Meaning-list">
             {props.meaning.definitions.map(function (definition, index)
             {
                 return(
-                    <div key={index}>
-                        <div>
-                            <strong>Definition: </strong> {definition.definition}
-                            <br />
-                            <strong>Example: </strong>
-                            <em>{definition.example}</em>
-                            <br />
-                           
+                    <li key={index}>
 
-                        </div>
-                    </div>
+                       <strong>Definition: </strong> {definition.definition}
+                       <br />
+                       <strong>Example: </strong>
+                       <em>{definition.example}</em>
+                       <br />  
+                    </li>
                 );
             })}
+            </ol>
+            <p><Synonyms synonyms = {props.meaning.synonyms} /></p>
               
         </div>
     );
