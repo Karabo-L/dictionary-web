@@ -1,0 +1,30 @@
+.Meaning {
+  counter-reset: definition;
+}
+
+.Meaning h3 {
+  margin: 0 0 4px;
+  font-size: 22px;
+  font-weight: 500;
+  color: #d6119b;
+  text-transform: capitalize;
+}
+
+.Meaning .definition {
+  display: flex;
+  font-size: 14px;
+  line-height: 1.5;
+  counter-increment: definition;
+}
+
+.Meaning .definition::before {
+  content: counter(definition) ".";
+  width: 22px;
+}
+
+.Meaning .example {
+  margin: 0 0 6px 22px;
+  font-size: 14px;
+  font-style: italic;
+  color: #666666;
+}

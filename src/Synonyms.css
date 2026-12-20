@@ -1,0 +1,29 @@
+.Synonyms {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0 0 0 22px;
+  font-size: 14px;
+}
+
+.Synonyms::before {
+  content: "Synonyms:";
+  display: block;
+  margin-left: -22px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #d6119b;
+}
+
+.Synonyms:empty {
+  display: none;
+}
+
+.Synonyms li {
+  display: inline;
+  padding: 0;
+  font-size: 14px;
+}
+
+.Synonyms li + li::before {
+  content: ", ";
+}

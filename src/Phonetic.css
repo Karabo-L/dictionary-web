@@ -1,0 +1,27 @@
+.Phonetic {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 8px 0 0;
+}
+
+.Phonetic .text {
+  order: -1;
+  opacity: 1;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.Phonetic a {
+  border: none;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 400;
+  color: #d6119b;
+  text-decoration: none;
+}
+
+.Phonetic a:hover {
+  background: none;
+  text-decoration: underline;
+}

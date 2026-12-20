@@ -1,155 +1,37 @@
-.Dictionary-form
-{
+.Dictionary h1 {
+  display: none;
+}
+
+.Dictionary .hint {
+  display: none;
+}
+
+.Dictionary form {
   display: flex;
   align-items: center;
   border: 2px solid #d6119b;
   border-radius: 10px;
   padding: 8px 8px 8px 22px;
-  background : #ffffff;
 }
 
-.Dictionary-input
-{
+.Dictionary input {
   flex: 1;
+  min-width: 0;
   border: none;
   outline: none;
-  font-size: 17px;
   background: transparent;
   font-family: inherit;
+  font-size: 17px;
   color: #333333;
+  padding: 8px 0;
 }
 
-.Dictionary-button
-{
+.Dictionary form::after {
+  content: "SEARCH";
   background-color: #e56cc0;
   color: #000000;
-  border: none;
-  padding: 8px 34px;
   border-radius: 10px;
-  cursor: pointer;
+  padding: 8px 34px;
   font-size: 16px;
-  font-family: inherit;
-  text-transform: uppercase;
-}
-
-.Dictionary-button:hover
-{
-  background-color: #d6119b;
-  color: #ffffff;
-}
-
-
-.Results
-{
-  margin-top: 40px;
-}
-
-.Results-word-card
-{
-    background-color: #f5f5f5;
-    border: 2px solid #d6119b;
-    border-radius: 10px;
-    padding: 14px 12px 12px;
-    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
-}
-
-.Results-word
-{
-   margin: 0;
-   font-size: 40px;
-   font-weight: 500;
-   line-height: 1.1;
-   color: #000000;
-}
-
-
-.Phonetics a
-{
-  margin-left: 10px;
-  font-weight: 400;
-  color: #d6119b;
-  text-decoration: none;
-}
-
-.Phonetics a:hover
-{
-  text-decoration: underline;
-}
-
-
-
-.Meaning
-{
-  margin-top: 22px;
-  padding: 0 4px;
-}
-
-.Meaning-part
-{
-  margin: 0;
-  font-size: 22px;
-  font-weight: 500;
-  color: #d6119b;
-  text-transform: capitalize;
-
-}
-
-.Meaning-list
-{
-  margin:0;
-  padding-left: 18px;
-  font-size: 14px;
-  line-height: 1.5;
-}
-
-.Meaning-list li
-{
-  margin-bottom: 6px;
-}
-
-.Meaning-example
-{
-  display: block;
-  color: #666666;
-  font-style: italic;
-}
-
-
-
-.Synonyms
-{
-  margin-top: 15px;
- 
-}
-
-.Synonyms-title
-{
-  margin: 0 0 2px;
-  font-size: 18px;
-  font-weight: 500;
-  color: #d6119b;
-}
-
-.Synonyms-list
-{
-  margin: 0 0 22px;
-  font-size: 14px;
-}
-
-.Photos {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px 40px;
-  margin-top: 50px;
-}
-
-.Photos-item {
-  width: 100%;
-  aspect-ratio: 122 / 77;
-  background: #d9d9d9;
-}
-
-.Photos-note
-{
-    color: red;
+  pointer-events: none;
 }

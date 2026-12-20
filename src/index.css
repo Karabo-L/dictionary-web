@@ -2,8 +2,9 @@
 
 body {
   margin: 0;
-  font-family: 'Abhaya Libre', Georgia , serif;
+  font-family: 'Abhaya Libre', Georgia, serif;
   background-color: #ffffff;
+  color: #000000;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
